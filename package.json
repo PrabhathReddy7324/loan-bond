@@ -1,0 +1,25 @@
+{
+    "name": "loan-bond-app",
+    "version": "1.0.0",
+    "description": "Blockchain Loan Bond System",
+    "main": "hardhat.config.js",
+    "directories": {
+        "test": "test"
+    },
+    "scripts": {
+        "compile": "npx hardhat compile",
+        "test": "npx hardhat test",
+        "node": "npx hardhat node",
+        "deploy": "npx hardhat run scripts/deploy.js --network localhost",
+        "frontend": "cd frontend && npm start",
+        "dev": "concurrently \"npx hardhat node\" \"cd frontend && npm start\""
+    },
+    "devDependencies": {
+        "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+        "hardhat": "^2.19.0"
+    },
+    "dependencies": {
+        "ethers": "^6.10.0",
+        "concurrently": "^8.2.0"
+    }
+}

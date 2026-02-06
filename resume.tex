@@ -1,0 +1,220 @@
+\documentclass[a4paper,11pt]{article}
+
+% ---------------- PACKAGES ----------------
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+\usepackage[most]{tcolorbox}
+
+% ---------------- COLORS ----------------
+\definecolor{darkblue}{RGB}{0,0,139}
+
+% ---------------- PAGE SETUP ----------------
+\setlength{\multicolsep}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+\setlength{\footskip}{5pt}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkblue,
+    filecolor=darkblue,
+    urlcolor=darkblue,
+}
+
+% ---------------- TCOLORBOX ----------------
+\tcbset{
+    frame code={},
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=0pt,
+    colback=gray!20,
+    colframe=white,
+    width=\dimexpr\textwidth\relax,
+    enlarge left by=-2mm,
+    boxsep=4pt,
+    arc=0pt,
+    outer arc=0pt,
+}
+
+\urlstyle{same}
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% ---------------- SECTION STYLE ----------------
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+% ---------------- COMMANDS ----------------
+\newcommand{\resumeItem}[2]{\item{\textbf{#1:} #2 \vspace{-0.5mm}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{0.5mm}\item
+  \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textit{\footnotesize{#4}} \\
+    \textit{\footnotesize{#3}} & \footnotesize{#2}
+  \end{tabular*}
+  \vspace{-2.4mm}
+}
+
+\newcommand{\resumePOR}[3]{
+  \vspace{0.5mm}\item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#2} & \textit{\small{#3}}
+  \end{tabular*}
+  \vspace{-2mm}
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=*, labelsep=1mm, itemsep=0.3mm]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-1mm}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*, labelsep=1mm, itemsep=1mm]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*, itemsep=1.2mm, rightmargin=2ex]}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+
+% ---------------- DOCUMENT ----------------
+\begin{document}
+
+% ---------------- HEADER ----------------
+\begin{center}
+    {\Huge\textbf{K PRABHATH REDDY}} \\[2mm]
+    \small{+91 8919040207 \textbar{} \href{mailto:prabhathbdl@gmail.com}{prabhathbdl@gmail.com}} \\[1mm]
+    \small{
+    \href{https://www.linkedin.com/in/prabhath-reddy-225b22252}{linkedin.com/in/prabhath-reddy-225b22252}
+    \textbar{} Kadapa, Andhra Pradesh, India
+    }
+\end{center}
+
+\vspace{2mm}
+
+% ---------------- EDUCATION ----------------
+\section*{Education}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{PES University}
+{Bangalore, India}
+{B.Tech in Computer Science and Engineering}
+{08/2022 -- Present}
+\resumeItemListStart
+\resumeItem{GPA}{7.18 / 10.00}
+\resumeItemListEnd
+
+\resumeSubheading
+{Narayana Junior College}
+{Vijayawada, India}
+{Intermediate Education}
+{06/2020 -- 06/2022}
+\resumeItemListStart
+\resumeItem{Score}{854 / 1000}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% ---------------- SKILLS ----------------
+\section*{Skills}
+\resumeHeadingSkillStart
+\resumeItem{Programming}{Python, C/C++, SQL, Solidity}
+\resumeItem{Backend Development}{REST APIs, Node.js, Express.js}
+\resumeItem{Frontend}{React.js, JavaScript, HTML, CSS}
+\resumeItem{Blockchain}{Ethereum, Smart Contracts, Hardhat, Ethers.js, MetaMask}
+\resumeItem{Databases \& Tools}{MySQL, SQLite, Git, Linux, Docker (basic)}
+\resumeHeadingSkillEnd
+
+% ---------------- PROJECTS ----------------
+\section*{Projects}
+\resumeSubHeadingListStart
+
+\item \textbf{QuickShare – P2P Desktop File Transfer Application}
+\textit{Python, Tkinter, TCP/UDP Sockets, Threading}
+\vspace{1mm}
+\small{
+Designed and built a cross-platform peer-to-peer desktop application for real-time file sharing 
+between computers on a local network without requiring a central server. Implemented UDP 
+broadcast-based device discovery with automatic peer detection and a "Receive Mode" toggle 
+for enhanced discoverability. Developed a high-performance TCP-based file transfer protocol 
+with chunked streaming, SHA-256 checksum verification for data integrity, and length-prefixed 
+message framing. Built a modern dark-themed Tkinter GUI with real-time transfer progress 
+tracking and dynamic device status indicators. Utilized Python's threading and socket 
+modules to handle concurrent network operations with 64KB chunks and 256KB buffers for 
+efficient large file transfers.
+}
+\vspace{1mm}
+\small{\href{https://github.com/PrabhathReddy7324/quickshare-python.git}{github.com/PrabhathReddy7324/quickshare-python.git}}
+\vspace{2mm}
+
+\item \textbf{LoanBond – Blockchain-Based Loan Management DApp}
+\textit{Solidity, React.js, Node.js, Express.js, MySQL, Ethers.js, Hardhat}
+\vspace{1mm}
+\small{
+Developed a full-stack decentralized application for creating and managing loan bonds on 
+the Ethereum blockchain. Designed and deployed Solidity smart contracts implementing 
+mutual consent workflows for bond creation, acceptance, repayment, and extensions with 
+support for both simple and compound interest calculations. Built a Node.js/Express 
+backend with JWT authentication, MySQL database for user management, and RESTful APIs 
+for hybrid on-chain/off-chain data storage. Created a React.js frontend with MetaMask 
+wallet integration, automatic network switching, and mobile number-based user 
+identification. Implemented INR currency display and comprehensive bond lifecycle 
+management including extension proposals and cancellation workflows.
+}
+\vspace{1mm}
+\small{\href{https://github.com/PrabhathReddy7324/loan-bond.git}{github.com/PrabhathReddy7324/loan-bond.git}}
+\vspace{2mm}
+
+\item \textbf{Laptop Finder \& Comparison Platform}
+\textit{React.js, Node.js, Express.js, MySQL}
+\vspace{1mm}
+\small{
+Built a full-stack e-commerce solution addressing the problem of fragmented laptop product 
+data across multiple retailers. Designed and implemented a dual-interface architecture: 
+a public-facing platform for users to browse, filter, and compare devices, and a secure 
+admin dashboard for managing product catalogs, pricing data, and customer reviews. 
+Developed a normalized MySQL database schema with 8+ interconnected tables supporting 
+complex business logic for product specifications, 
+pricing aggregation. Created RESTful APIs enabling seamless data flow between frontend 
+and backend systems.
+}
+\vspace{1mm}
+\small{\href{https://github.com/PrabhathReddy7324/laptopfinder.git}{github.com/PrabhathReddy7324/laptopfinder.git}}
+
+\resumeSubHeadingListEnd
+
+% ---------------- ACHIEVEMENTS ----------------
+\section*{Achievements}
+\resumeSubHeadingListStart
+\resumeItem{CRAIYON – 3rd Place}{Technical hackathon conducted by AURA Club, PES University (02/2024)}
+\resumeSubHeadingListEnd
+
+% ---------------- CERTIFICATIONS ----------------
+
+% ---------------- GITHUB / LINKS ----------------
+\section*{GitHub}
+\resumeSubHeadingListStart
+\resumeItem{Portfolio}{\href{https://github.com/PrabhathReddy7324}{github.com/PrabhathReddy7324}}
+\resumeSubHeadingListEnd
+
+% ---------------- ADDITIONAL ----------------
+
+\end{document}
